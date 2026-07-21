@@ -72,7 +72,7 @@ def candidate() -> Candidate:
         docs_url="https://tesseract-ocr.github.io/tessdoc/",
         kind="local_tool",
         build_commands=[
-            "sudo apt-get update && sudo apt-get install -y tesseract-ocr python3-pip",
+            "apt-get update && apt-get install -y tesseract-ocr python3-pip",
             "pip install pytesseract pillow",
         ],
         adapter_code=_ADAPTER_BODY.strip() + "\n\n" + RESULT_JSON_WRAPPER,
